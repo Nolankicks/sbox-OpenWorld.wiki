@@ -1,16 +1,49 @@
 Items in this game are created by using the PopUpUi component. This helps create droppable items and interactable actions.
 It looks like this when you hover over it:
+
+
+
 ![image](https://github.com/Nolankicks/sbox-OpenWorld/assets/95300917/8c9d1898-a823-4c64-90dc-27003efdcbf0)
+
+
+
 This component comes with a few fields:
 "Name" is the main text that is displayed on the pop-up. The description is the smaller text at the bottom. The selected input in the input that needs to be pressed to interact with the UI.
+
+
+
 ![image](https://github.com/Nolankicks/sbox-OpenWorld/assets/95300917/8f100059-2276-437e-a40b-6eebfc8cb080)
+
+
+
 The function of the item is defined by the action graph tied to the item.
+
+
+
 ![image](https://github.com/Nolankicks/sbox-OpenWorld/assets/95300917/acc43f13-2af6-4bc6-bb78-c2214197e371)
+
+
+
 This can have many functions like picking up a weapon: 
+
+
+
 ![image](https://github.com/Nolankicks/sbox-OpenWorld/assets/95300917/ce4ca8f9-ec91-4f53-8a87-611ab9ee3322)
+
+
+
 Adding ammo to the player:
+
+
+
 ![image](https://github.com/Nolankicks/sbox-OpenWorld/assets/95300917/fb6bf2f1-c9bf-435d-8866-34a57b6914f1)
+
+
+
 Or just logging things to the console:
+
+
+
 ![image](https://github.com/Nolankicks/sbox-OpenWorld/assets/95300917/9b30b2f2-18f5-41ff-8038-603fc18de14a)
 
 Paste this code into the action graph to preview these nodes:
